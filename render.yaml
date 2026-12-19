@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: aldar-preview
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: echo "no build needed"
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 22.13.0
+      - key: SEED_DEMO
+        value: "1"

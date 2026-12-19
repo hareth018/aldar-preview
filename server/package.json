@@ -1,0 +1,1 @@
+{"name":"aldar-center","version":"1.0.0","private":true,"description":"موقع ونظام مركز الدار للعلاج الطبيعي","engines":{"node":">=22.13"},"scripts":{"start":"node server.js","demo":"SEED_DEMO=1 node server.js"}}
